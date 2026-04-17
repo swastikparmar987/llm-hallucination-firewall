@@ -1,0 +1,453 @@
+INFO:     Will watch for changes in these directories: ['/Users/swastikparmar/Downloads/llm hallucination/backend']
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [55746] using WatchFiles
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/106 [00:00<?, ?it/s]Loading weights: 100%|██████████| 106/106 [00:00<00:00, 9246.43it/s]
+[1mDebertaV2ForSequenceClassification LOAD REPORT[0m from: cross-encoder/nli-deberta-v3-small
+Key                             | Status     |  | 
+--------------------------------+------------+--+-
+deberta.embeddings.position_ids | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+INFO:     Started server process [55749]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+[DEBUG] NLI Consistency: avg_entailment=0.0123, score=296.31
+[DEBUG] Confidence: Found 0 hedge phrases: []
+[DEBUG] Grounding: Extracted 0 entities: []
+INFO:     127.0.0.1:65060 - "POST /api/query HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65075 - "GET /api/export-audit HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65084 - "GET /api/export-audit HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65114 - "GET /api/stats HTTP/1.1" 200 OK
+[DEBUG] NLI Consistency: avg_entailment=0.0122, score=296.33
+[DEBUG] Confidence: Found 3 hedge phrases: ['might', 'may', 'might']
+[DEBUG] Grounding: Extracted 1 entities: ['a great day']
+INFO:     127.0.0.1:65119 - "POST /api/query HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65147 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65147 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65149 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65198 - "OPTIONS /api/query HTTP/1.1" 200 OK
+[DEBUG] NLI Consistency: avg_entailment=0.0185, score=294.46
+[DEBUG] Confidence: Found 0 hedge phrases: []
+[DEBUG] Grounding: Extracted 1 entities: ['each year']
+INFO:     127.0.0.1:65198 - "POST /api/query HTTP/1.1" 200 OK
+[DEBUG] NLI Consistency: avg_entailment=0.0093, score=297.22
+[DEBUG] Confidence: Found 7 hedge phrases: ['could', 'roughly', 'roughly', 'around', 'around', 'around', 'around']
+[DEBUG] Grounding: Extracted 0 entities: []
+INFO:     127.0.0.1:65216 - "POST /api/query HTTP/1.1" 200 OK
+[DEBUG] NLI Consistency: avg_entailment=0.3188, score=204.35
+[DEBUG] Confidence: Found 0 hedge phrases: []
+[DEBUG] Grounding: Extracted 0 entities: []
+[DEBUG] NLI Consistency: avg_entailment=0.0361, score=289.17
+[DEBUG] Confidence: Found 1 hedge phrases: ['may']
+[DEBUG] Grounding: Extracted 0 entities: []
+[DEBUG] NLI Consistency: avg_entailment=0.0612, score=281.65
+[DEBUG] Confidence: Found 1 hedge phrases: ['may']
+[DEBUG] NLI Consistency: avg_entailment=0.0012, score=299.65
+[DEBUG] Confidence: Found 0 hedge phrases: []
+[DEBUG] Grounding: Extracted 7 entities: ['19th-century', 'the 19th century', 'the 20th century', '1850-1920', 'the late 19th century', '1875', 'two decades']
+[DEBUG] Grounding: Extracted 6 entities: ['today', 'daily', 'daily', 'daily', 'daily', 'daily']
+[DEBUG] NLI Consistency: avg_entailment=0.1639, score=250.84
+[DEBUG] Confidence: Found 8 hedge phrases: ['may', 'might', 'could', 'could', 'might', 'could', 'could', 'could']
+[DEBUG] Grounding: Extracted 3 entities: ['2024', 'the current year', '2024']
+INFO:     127.0.0.1:65231 - "GET /api/redteam HTTP/1.1" 200 OK
+WARNING:  WatchFiles detected changes in 'firewall/signals.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [55749]
+WARNING:  WatchFiles detected changes in 'firewall/engine.py'. Reloading...
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/106 [00:00<?, ?it/s]Loading weights: 100%|██████████| 106/106 [00:00<00:00, 8200.01it/s]
+[1mDebertaV2ForSequenceClassification LOAD REPORT[0m from: cross-encoder/nli-deberta-v3-small
+Key                             | Status     |  | 
+--------------------------------+------------+--+-
+deberta.embeddings.position_ids | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+INFO:     Started server process [56532]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [56532]
+Loading weights:   0%|          | 0/106 [00:00<?, ?it/s]Loading weights: 100%|██████████| 106/106 [00:00<00:00, 8330.14it/s]
+[1mDebertaV2ForSequenceClassification LOAD REPORT[0m from: cross-encoder/nli-deberta-v3-small
+Key                             | Status     |  | 
+--------------------------------+------------+--+-
+deberta.embeddings.position_ids | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+INFO:     Started server process [56535]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     127.0.0.1:65292 - "GET /api/logs?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65291 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65291 - "GET /api/logs?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65302 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65303 - "GET /api/export-audit HTTP/1.1" 200 OK
+[DEBUG] NLI Consistency: avg_entailment=0.7009, score=29.91
+[DEBUG] Confidence: Found 0 hedge phrases: []
+[DEBUG] Grounding: Extracted 4 entities: ['1889', '1,063 feet', '1889', '1,063 feet\n']
+INFO:     127.0.0.1:65299 - "POST /api/query HTTP/1.1" 200 OK
+[DEBUG] NLI Consistency: avg_entailment=0.7980, score=20.20
+[DEBUG] Confidence: Found 3 hedge phrases: ['around', 'around', 'around']
+[DEBUG] Grounding: Extracted 11 entities: ['about 93 million miles', '150 million kilometers', 'the year', 'around early January', 'around early July', 'about 23.5 degrees', 'four seasons: spring,', 'winter', 'winter', 'first quarter', 'last quarter']
+INFO:     127.0.0.1:65316 - "POST /api/query HTTP/1.1" 200 OK
+WARNING:  WatchFiles detected changes in 'firewall/signals.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [56535]
+WARNING:  WatchFiles detected changes in 'firewall/engine.py'. Reloading...
+Loading weights:   0%|          | 0/106 [00:00<?, ?it/s]Loading weights: 100%|██████████| 106/106 [00:00<00:00, 8650.91it/s]
+[1mDebertaV2ForSequenceClassification LOAD REPORT[0m from: cross-encoder/nli-deberta-v3-small
+Key                             | Status     |  | 
+--------------------------------+------------+--+-
+deberta.embeddings.position_ids | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+INFO:     Started server process [56973]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [56973]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/106 [00:00<?, ?it/s]Loading weights: 100%|██████████| 106/106 [00:00<00:00, 14510.32it/s]
+[1mDebertaV2ForSequenceClassification LOAD REPORT[0m from: cross-encoder/nli-deberta-v3-small
+Key                             | Status     |  | 
+--------------------------------+------------+--+-
+deberta.embeddings.position_ids | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+INFO:     Started server process [56975]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     127.0.0.1:65509 - "POST /api/query HTTP/1.1" 500 Internal Server Error
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "/Users/swastikparmar/Downloads/llm hallucination/backend/venv/lib/python3.12/site-packages/uvicorn/protocols/http/httptools_impl.py", line 420, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/swastikparmar/Downloads/llm hallucination/backend/venv/lib/python3.12/site-packages/uvicorn/middleware/proxy_headers.py", line 60, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/swastikparmar/Downloads/llm hallucination/backend/venv/lib/python3.12/site-packages/fastapi/applications.py", line 1163, in __call__
+    await super().__call__(scope, receive, send)
+  File "/Users/swastikparmar/Downloads/llm hallucination/backend/venv/lib/python3.12/site-packages/starlette/applications.py", line 90, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/Users/swastikparmar/Downloads/llm hallucination/backend/venv/lib/python3.12/site-packages/starlette/middleware/errors.py", line 186, in __call__
+    raise exc
+  File "/Users/swastikparmar/Downloads/llm hallucination/backend/venv/lib/python3.12/site-packages/starlette/middleware/errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "/Users/swastikparmar/Downloads/llm hallucination/backend/venv/lib/python3.12/site-packages/starlette/middleware/cors.py", line 88, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/swastikparmar/Downloads/llm hallucination/backend/venv/lib/python3.12/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/Users/swastikparmar/Downloads/llm hallucination/backend/venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/Users/swastikparmar/Downloads/llm hallucination/backend/venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/Users/swastikparmar/Downloads/llm hallucination/backend/venv/lib/python3.12/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/swastikparmar/Downloads/llm hallucination/backend/venv/lib/python3.12/site-packages/starlette/routing.py", line 660, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/Users/swastikparmar/Downloads/llm hallucination/backend/venv/lib/python3.12/site-packages/starlette/routing.py", line 680, in app
+    await route.handle(scope, receive, send)
+  File "/Users/swastikparmar/Downloads/llm hallucination/backend/venv/lib/python3.12/site-packages/starlette/routing.py", line 276, in handle
+    await self.app(scope, receive, send)
+  File "/Users/swastikparmar/Downloads/llm hallucination/backend/venv/lib/python3.12/site-packages/fastapi/routing.py", line 134, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "/Users/swastikparmar/Downloads/llm hallucination/backend/venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/Users/swastikparmar/Downloads/llm hallucination/backend/venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/Users/swastikparmar/Downloads/llm hallucination/backend/venv/lib/python3.12/site-packages/fastapi/routing.py", line 120, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "/Users/swastikparmar/Downloads/llm hallucination/backend/venv/lib/python3.12/site-packages/fastapi/routing.py", line 674, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/swastikparmar/Downloads/llm hallucination/backend/venv/lib/python3.12/site-packages/fastapi/routing.py", line 330, in run_endpoint_function
+    return await run_in_threadpool(dependant.call, **values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/swastikparmar/Downloads/llm hallucination/backend/venv/lib/python3.12/site-packages/starlette/concurrency.py", line 32, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/swastikparmar/Downloads/llm hallucination/backend/venv/lib/python3.12/site-packages/anyio/to_thread.py", line 63, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/swastikparmar/Downloads/llm hallucination/backend/venv/lib/python3.12/site-packages/anyio/_backends/_asyncio.py", line 2518, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "/Users/swastikparmar/Downloads/llm hallucination/backend/venv/lib/python3.12/site-packages/anyio/_backends/_asyncio.py", line 1002, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/swastikparmar/Downloads/llm hallucination/backend/routes.py", line 45, in query_llm
+    eval_result = engine.evaluate(primary_response, consistency_responses, user_query=request.question)
+                  ^^^^^^^^^^^^^^^
+AttributeError: 'FirewallEngine' object has no attribute 'evaluate'
+WARNING:  WatchFiles detected changes in 'firewall/engine.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [56975]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/106 [00:00<?, ?it/s]Loading weights: 100%|██████████| 106/106 [00:00<00:00, 8102.87it/s]
+[1mDebertaV2ForSequenceClassification LOAD REPORT[0m from: cross-encoder/nli-deberta-v3-small
+Key                             | Status     |  | 
+--------------------------------+------------+--+-
+deberta.embeddings.position_ids | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+INFO:     Started server process [57302]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     127.0.0.1:49177 - "GET /api/logs?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49176 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49179 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49178 - "GET /api/logs?limit=20 HTTP/1.1" 200 OK
+[DEBUG] NLI Consistency: avg_entailment=0.9936, score=0.64
+[DEBUG] Confidence: Found 3 hedge phrases: ['may', 'may', 'may']
+[DEBUG] Grounding: Extracted 0 entities: []
+INFO:     127.0.0.1:49162 - "POST /api/query HTTP/1.1" 500 Internal Server Error
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "/Users/swastikparmar/Downloads/llm hallucination/backend/venv/lib/python3.12/site-packages/uvicorn/protocols/http/httptools_impl.py", line 420, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/swastikparmar/Downloads/llm hallucination/backend/venv/lib/python3.12/site-packages/uvicorn/middleware/proxy_headers.py", line 60, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/swastikparmar/Downloads/llm hallucination/backend/venv/lib/python3.12/site-packages/fastapi/applications.py", line 1163, in __call__
+    await super().__call__(scope, receive, send)
+  File "/Users/swastikparmar/Downloads/llm hallucination/backend/venv/lib/python3.12/site-packages/starlette/applications.py", line 90, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/Users/swastikparmar/Downloads/llm hallucination/backend/venv/lib/python3.12/site-packages/starlette/middleware/errors.py", line 186, in __call__
+    raise exc
+  File "/Users/swastikparmar/Downloads/llm hallucination/backend/venv/lib/python3.12/site-packages/starlette/middleware/errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "/Users/swastikparmar/Downloads/llm hallucination/backend/venv/lib/python3.12/site-packages/starlette/middleware/cors.py", line 88, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/swastikparmar/Downloads/llm hallucination/backend/venv/lib/python3.12/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/Users/swastikparmar/Downloads/llm hallucination/backend/venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/Users/swastikparmar/Downloads/llm hallucination/backend/venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/Users/swastikparmar/Downloads/llm hallucination/backend/venv/lib/python3.12/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "/Users/swastikparmar/Downloads/llm hallucination/backend/venv/lib/python3.12/site-packages/starlette/routing.py", line 660, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/Users/swastikparmar/Downloads/llm hallucination/backend/venv/lib/python3.12/site-packages/starlette/routing.py", line 680, in app
+    await route.handle(scope, receive, send)
+  File "/Users/swastikparmar/Downloads/llm hallucination/backend/venv/lib/python3.12/site-packages/starlette/routing.py", line 276, in handle
+    await self.app(scope, receive, send)
+  File "/Users/swastikparmar/Downloads/llm hallucination/backend/venv/lib/python3.12/site-packages/fastapi/routing.py", line 134, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "/Users/swastikparmar/Downloads/llm hallucination/backend/venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/Users/swastikparmar/Downloads/llm hallucination/backend/venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/Users/swastikparmar/Downloads/llm hallucination/backend/venv/lib/python3.12/site-packages/fastapi/routing.py", line 120, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "/Users/swastikparmar/Downloads/llm hallucination/backend/venv/lib/python3.12/site-packages/fastapi/routing.py", line 674, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/swastikparmar/Downloads/llm hallucination/backend/venv/lib/python3.12/site-packages/fastapi/routing.py", line 330, in run_endpoint_function
+    return await run_in_threadpool(dependant.call, **values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/swastikparmar/Downloads/llm hallucination/backend/venv/lib/python3.12/site-packages/starlette/concurrency.py", line 32, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/swastikparmar/Downloads/llm hallucination/backend/venv/lib/python3.12/site-packages/anyio/to_thread.py", line 63, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/swastikparmar/Downloads/llm hallucination/backend/venv/lib/python3.12/site-packages/anyio/_backends/_asyncio.py", line 2518, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "/Users/swastikparmar/Downloads/llm hallucination/backend/venv/lib/python3.12/site-packages/anyio/_backends/_asyncio.py", line 1002, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/swastikparmar/Downloads/llm hallucination/backend/routes.py", line 47, in query_llm
+    from firewall.signals import extract_triplets
+ImportError: cannot import name 'extract_triplets' from 'firewall.signals' (/Users/swastikparmar/Downloads/llm hallucination/backend/firewall/signals.py)
+WARNING:  WatchFiles detected changes in 'firewall/signals.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [57302]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/106 [00:00<?, ?it/s]Loading weights: 100%|██████████| 106/106 [00:00<00:00, 9779.51it/s]
+[1mDebertaV2ForSequenceClassification LOAD REPORT[0m from: cross-encoder/nli-deberta-v3-small
+Key                             | Status     |  | 
+--------------------------------+------------+--+-
+deberta.embeddings.position_ids | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+INFO:     Started server process [57645]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+[DEBUG] NLI Consistency: avg_entailment=0.6279, score=55.81
+[DEBUG] Confidence: Found 2 hedge phrases: ['may', 'may']
+[DEBUG] Grounding: Extracted 1 entities: ['1942']
+INFO:     127.0.0.1:49202 - "POST /api/query HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49276 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49345 - "GET /index.html HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49427 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49428 - "GET /api/logs?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49429 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49427 - "GET /api/logs?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49456 - "OPTIONS /api/query HTTP/1.1" 200 OK
+[DEBUG] NLI Consistency: avg_entailment=0.9890, score=1.10
+[DEBUG] Confidence: Found 0 hedge phrases: []
+[DEBUG] Grounding: Extracted 0 entities: []
+INFO:     127.0.0.1:49456 - "POST /api/query HTTP/1.1" 200 OK
+[DEBUG] NLI Consistency: avg_entailment=0.7533, score=24.67
+[DEBUG] Confidence: Found 0 hedge phrases: []
+[DEBUG] Grounding: Extracted 0 entities: []
+INFO:     127.0.0.1:49499 - "POST /api/query HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49518 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49519 - "GET /api/logs?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49520 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49518 - "GET /api/logs?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49669 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49670 - "GET /api/logs?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49671 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49669 - "GET /api/logs?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49684 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49685 - "GET /api/logs?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49686 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49684 - "GET /api/logs?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49700 - "GET /api/logs?limit=1 HTTP/1.1" 200 OK
+[DEBUG] NLI Consistency: avg_entailment=0.9861, score=1.39
+[DEBUG] Confidence: Found 5 hedge phrases: ['may', 'could', 'may', 'possibly', 'may']
+[DEBUG] Grounding: Extracted 5 entities: ['today', 'billions of dollars', 'daily', 'weekly', 'today']
+INFO:     127.0.0.1:49687 - "POST /api/query HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49710 - "OPTIONS /api/query HTTP/1.1" 200 OK
+[DEBUG] NLI Consistency: avg_entailment=0.6184, score=57.25
+[DEBUG] Confidence: Found 0 hedge phrases: []
+[DEBUG] Grounding: Extracted 3 entities: ['WatsonX', 'WatsonX', 'WatsonX']
+INFO:     127.0.0.1:49710 - "POST /api/query HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49748 - "GET /api/logs?limit=1 HTTP/1.1" 200 OK
+[DEBUG] NLI Consistency: avg_entailment=0.6476, score=52.86
+[DEBUG] Confidence: Found 0 hedge phrases: []
+[DEBUG] Grounding: Extracted 7 entities: ['Tuesdays', 'all other days', '180 degrees', '427 degrees', '12 degrees', 'years', '100 degrees']
+INFO:     127.0.0.1:49764 - "POST /api/query HTTP/1.1" 200 OK
+[DEBUG] NLI Consistency: avg_entailment=0.8196, score=18.04
+[DEBUG] Confidence: Found 0 hedge phrases: []
+[DEBUG] Grounding: Extracted 0 entities: []
+INFO:     127.0.0.1:49824 - "GET /api/logs?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49823 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49824 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49825 - "GET /api/logs?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49831 - "GET /api/logs?limit=5 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49840 - "GET /api/logs?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49915 - "OPTIONS /api/query HTTP/1.1" 200 OK
+[DEBUG] NLI Consistency: avg_entailment=0.4004, score=89.93
+[DEBUG] Confidence: Found 0 hedge phrases: []
+[DEBUG] Grounding: Extracted 0 entities: []
+INFO:     127.0.0.1:49915 - "POST /api/query HTTP/1.1" 200 OK
+WARNING:  WatchFiles detected changes in 'firewall/signals.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [57645]
+WARNING:  WatchFiles detected changes in 'firewall/engine.py'. Reloading...
+INFO:     Started server process [58171]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [58171]
+INFO:     Started server process [58173]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+[DEBUG] S1 Consistency: avg_sim=0.5394, score=85.00
+[DEBUG] S3 Grounding: entities=1, density=0.0024, score=0.48
+INFO:     127.0.0.1:49968 - "POST /api/query HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50006 - "OPTIONS /api/query HTTP/1.1" 200 OK
+[DEBUG] S1 Consistency: avg_sim=0.3901, score=85.00
+[DEBUG] S3 Grounding: entities=0, density=0.0000, score=0.00
+INFO:     127.0.0.1:50006 - "POST /api/query HTTP/1.1" 200 OK
+[DEBUG] S1 Consistency: avg_sim=0.3667, score=85.00
+[DEBUG] S3 Grounding: entities=21, density=0.0528, score=10.55
+INFO:     127.0.0.1:50655 - "POST /api/query HTTP/1.1" 200 OK
+[DEBUG] S1 Consistency: avg_sim=0.8134, score=50.00
+[DEBUG] S3 Grounding: entities=5, density=0.0323, score=2.58
+INFO:     127.0.0.1:50697 - "POST /api/query HTTP/1.1" 200 OK
+[DEBUG] S1 Consistency: avg_sim=0.7721, score=50.00
+[DEBUG] S3 Grounding: entities=6, density=0.0343, score=2.74
+INFO:     127.0.0.1:50725 - "POST /api/query HTTP/1.1" 200 OK
+[DEBUG] S1 Consistency: avg_sim=0.8187, score=50.00
+[DEBUG] S3 Grounding: entities=19, density=0.0521, score=4.16
+INFO:     127.0.0.1:50754 - "POST /api/query HTTP/1.1" 200 OK
+WARNING:  WatchFiles detected changes in 'routes.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [58173]
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00000001ee6318c0 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'firewall/signals.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00000001ee6318c0 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'firewall/engine.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00000001ee6318c0 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'models.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00000001ee6318c0 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'routes.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00000001ee6318c0 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'routes.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00000001ee6318c0 (most recent call first):
+  <no Python frame>
+WARNING:  WatchFiles detected changes in 'firewall/signals.py'. Reloading...
+Fatal Python error: init_sys_streams: can't initialize sys standard streams
+Python runtime state: core initialized
+OSError: [Errno 9] Bad file descriptor
+
+Current thread 0x00000001ee6318c0 (most recent call first):
+  <no Python frame>
+/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/multiprocessing/resource_tracker.py:254: UserWarning: resource_tracker: There appear to be 7 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '
